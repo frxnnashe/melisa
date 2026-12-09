@@ -55,4 +55,13 @@ describe('Hero', () => {
     expect(menuButton).toHaveFocus()
     expect(menuButton).toHaveAttribute('aria-expanded', 'false')
   })
+
+  it('closes the navigation when clicking outside it', () => {
+    render(<Hero />)
+    const button = screen.getByRole('button', { name: /abrir menu/i })
+    fireEvent.click(button)
+    fireEvent.pointerDown(document.body)
+    expect(button).toHaveAttribute('aria-expanded', 'false')
+  })
+
 })

@@ -1,4 +1,5 @@
 import About from './components/About'
+import ArtSection from './components/ArtSection'
 import Contact from './components/Contact'
 import DroneSection from './components/DroneSection'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
@@ -16,8 +17,9 @@ function App() {
         <Portfolio />
         <DroneSection />
         <About />
-        <Services />
         <SocialProof />
+        <ArtSection />
+        <Services />
         <Contact />
       </main>
       <Footer />

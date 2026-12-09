@@ -13,8 +13,8 @@ describe('Portfolio', () => {
     expect(screen.getByRole('tab', { name: 'Historias de Bodas' })).toBeInTheDocument()
     expect(screen.getByRole('tab', { name: 'Sesiones y Retratos' })).toBeInTheDocument()
     expect(screen.getByRole('tab', { name: 'Cobertura de eventos' })).toBeInTheDocument()
-    expect(screen.getByRole('tab', { name: 'Arquitectura y Producto' })).toBeInTheDocument()
-    expect(screen.getByRole('tab', { name: 'Video & Dron' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Arquitectura y Gastronomía' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Video & Dron Cinematográfico' })).toBeInTheDocument()
 
     expect(screen.getByText('Sol & Darko')).toBeInTheDocument()
     expect(screen.getByText('Marcelo & Michelli')).toBeInTheDocument()
@@ -48,5 +48,12 @@ describe('Portfolio', () => {
     const secondTab = screen.getByRole('tab', { name: 'Sesiones y Retratos' })
     expect(secondTab).toHaveAttribute('aria-selected', 'true')
     expect(secondTab).toHaveFocus()
+  })
+
+  it('opens the category selected from the navigation', () => {
+    render(<Portfolio />)
+    fireEvent(window, new CustomEvent('portfolio-category', { detail: 'retratos' }))
+    expect(screen.getByRole('tab', { name: 'Sesiones y Retratos' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.queryByText('Sol & Darko')).not.toBeInTheDocument()
   })
 })

@@ -13,17 +13,38 @@ export const heroImages = [
   '/hero/hero-4.webp',
   '/hero/hero-5.webp',
   '/hero/hero-6.webp',
+  '/hero/hero-7.webp',
 ]
 
 export const portfolioCategories = [
   { id: 'bodas', label: 'Historias de Bodas' },
   { id: 'retratos', label: 'Sesiones y Retratos' },
   { id: 'eventos', label: 'Cobertura de eventos' },
-  { id: 'producto', label: 'Arquitectura y Producto' },
-  { id: 'drone', label: 'Video & Dron' },
+  { id: 'producto', label: 'Arquitectura y Gastronomía' },
+  { id: 'drone', label: 'Video & Dron Cinematográfico' },
 ]
 
 export const weddings = [
+  {
+    couple: 'Poli & Jona',
+    location: 'Club Suizo, Bariloche',
+    images: Array.from({ length: 7 }, (_, index) => `/actualizacion/poli-jona-${index + 1}.webp`),
+  },
+  {
+    couple: 'Belén & Juan',
+    location: 'Capilla San Eduardo y Hotel Llao Llao',
+    images: Array.from({ length: 6 }, (_, index) => `/actualizacion/belen-juan-${index + 1}.webp`),
+  },
+  {
+    couple: 'Estefi & Javo',
+    location: 'Lowtar, Dina Huapi, Bariloche',
+    images: Array.from({ length: 5 }, (_, index) => `/actualizacion/estefi-javo-${index + 1}.webp`),
+  },
+  {
+    couple: 'Estefi & Nata',
+    location: 'Posada del Sol, Parque Nahuel Huapi',
+    images: Array.from({ length: 8 }, (_, index) => `/actualizacion/estefi-nata-${index + 1}.webp`),
+  },
   {
     couple: 'Sol & Darko',
     location: 'Patagonia Argentina',
@@ -67,31 +88,38 @@ export const postWeddingImages = [
 
 export const portraitGroups = [
   {
+    title: 'Parejas, familias y retratos',
+    description: 'Una mirada personal para cada historia.',
+    images: Array.from({ length: 4 }, (_, index) => `/actualizacion/retratos/personales-${index + 1}.webp`),
+  },
+  {
     title: 'Pedida de mano sorpresa en Bariloche',
     description: 'Una experiencia íntima en los paisajes de la Patagonia.',
-    images: ['/pedida-1.webp', '/pedida-2.webp'],
+    images: Array.from({ length: 4 }, (_, index) => `/actualizacion/retratos/propuesta-${index + 1}.webp`),
   },
   {
     title: 'Primavera',
     description: 'Flores y colores vibrantes.',
-    images: Array.from({ length: 6 }, (_, index) => `/primavera-${index + 1}.webp`),
+    images: Array.from({ length: 3 }, (_, index) => `/actualizacion/retratos/primavera-${index + 1}.webp`),
   },
   {
     title: 'Verano',
     description: 'Lagos turquesas y atardeceres tardíos.',
-    images: Array.from({ length: 8 }, (_, index) => `/verano-${index + 1}.webp`),
+    images: Array.from({ length: 8 }, (_, index) => `/actualizacion/retratos/verano-${index + 1}.webp`),
   },
   {
     title: 'Otoño',
     description: 'Tonos ocres y dorados.',
-    images: Array.from({ length: 7 }, (_, index) => `/otoño-${index + 1}.webp`),
+    images: Array.from({ length: 8 }, (_, index) => `/actualizacion/retratos/otono-${index + 1}.webp`),
   },
   {
     title: 'Invierno Patagónico',
     description: 'Magia bajo la nieve y paisajes blancos.',
-    images: Array.from({ length: 7 }, (_, index) => `/invierno-${index + 1}.webp`),
+    images: Array.from({ length: 6 }, (_, index) => `/actualizacion/retratos/invierno-${index + 1}.webp`),
   },
 ]
+
+export const landscapeImages = Array.from({ length: 20 }, (_, index) => `/actualizacion/retratos/paisajes-${index + 1}.webp`)
 
 export const portraitLocations = [
   {
@@ -121,49 +149,70 @@ export const eventImages = Array.from(
   (_, index) => `/evento-${index + 1}.webp`,
 )
 
+export const eventGroups = [
+  { title: 'Espectáculos y artes escénicas', images: Array.from({ length: 5 }, (_, index) => `/actualizacion/arte-eventos/espectaculos-${index + 1}.webp`) },
+  { title: 'Fiesta de la Nieve', images: Array.from({ length: 5 }, (_, index) => `/actualizacion/arte-eventos/nieve-${index + 1}.webp`) },
+  { title: 'Encuentros y celebraciones', images: Array.from({ length: 4 }, (_, index) => `/actualizacion/arte-eventos/encuentros-${index + 1}.webp`) },
+  { title: 'Marcas y experiencias', images: Array.from({ length: 3 }, (_, index) => `/actualizacion/arte-eventos/marcas-${index + 1}.webp`) },
+]
+
+export const brandGroups = [
+  { title: 'Espacios y ambientación', images: Array.from({ length: 2 }, (_, index) => `/actualizacion/arte-eventos/espacios-${index + 1}.webp`) },
+  { title: 'Gastronomía y producto', images: Array.from({ length: 3 }, (_, index) => `/actualizacion/arte-eventos/gastronomia-${index + 1}.webp`) },
+]
+
 export const services = [
   {
     id: 'bodas',
     title: 'Fotografía de Boda',
     description: 'Bodas en Bariloche y a destino.',
-    price: 'Desde USD 500',
+    price: 'Desde USD 450',
     quote: true,
     features: [
       'Cobertura completa del evento.',
       'Sesiones preboda y postboda.',
       'Video documental y dron.',
       'Bodas íntimas o elopements.',
-      'Asesoramiento de salones, decoración y maquillaje.',
+      'Asesoramiento integral para planificar tu boda.',
     ],
   },
   {
     id: 'retratos',
-    title: 'Fotografía de Retratos',
+    title: 'Retratos y Tour Fotográfico',
     description: 'Tour fotográfico.',
     price: 'Desde USD 200',
     features: [
-      'Sesiones personalizadas para parejas, familias y retratos.',
+      'Sesiones personalizadas para parejas, familias y ensayos fotográficos.',
       'Pedidas de mano sorpresa.',
-      'Fotografía con dron.',
+      'Servicio de video documental y video con dron.',
       'Locaciones en Bariloche, Villa La Angostura y San Martín de los Andes.',
     ],
   },
   {
     id: 'eventos',
-    title: 'Fotografía de Eventos',
+    title: 'Fotografía de Eventos y Marcas',
     description: 'Cobertura integral audiovisual.',
-    price: 'Desde USD 350',
+    price: 'Desde USD 250',
     quote: true,
     features: [
-      'Eventos corporativos.',
-      'Cumpleaños, aniversarios y fiestas de 15 años.',
+      'Cobertura de eventos corporativos e institucionales.',
+      'Eventos privados, aniversarios, cumpleaños y fiestas de 15 años.',
       'Video en vivo del momento.',
-      'Video tradicional y reels.',
+      'Video documental y clips de video.',
+      'Proyectos audiovisuales y contenido para marcas. Consultar cotización.',
     ],
   },
 ]
 
 export const reviews = [
+  {
+    id: 5,
+    name: 'Belén',
+    title: 'La mejor fotógrafa para tu boda',
+    text: 'El día de nuestra boda fue único y en gran parte se debe a Melisa, ya que nos acompañó desde el comienzo y nos ayudó con ideas creativas y compartiendo su experiencia.',
+    date: '20/10/2025',
+    sourceImage: '/actualizacion/resena-belen.webp',
+  },
   {
     id: 1,
     name: 'Natalia',
@@ -195,12 +244,13 @@ export const reviews = [
 ]
 
 export const awards = [
-  { name: 'Wedding Awards 2025', src: '/album/wedding-award-2025.webp' },
-  { name: 'Wedding Awards 2024', src: '/album/wedding-award-2024.webp' },
+  { name: 'Wedding Awards 2025', src: '/actualizacion/premio-2025.webp' },
+  { name: 'Wedding Awards 2024', src: '/actualizacion/premio-2024.webp' },
   { name: 'Casamientos.com', src: '/premio-1.webp' },
 ]
 
 export const instagramUrl = 'https://www.instagram.com/fotosmelisasantacruz/'
+export const contactEmail = 'fotografiamsc@gmail.com'
 export const photoTourUrl = 'https://www.barilochefototour.com.ar/'
 export const googleReviewsUrl =
   'https://www.google.com/search?q=Fotografia+Melisa+Santa+Cruz+Bariloche+rese%C3%B1as'

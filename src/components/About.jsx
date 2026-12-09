@@ -6,22 +6,22 @@ export default function About() {
       <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <div className="relative mx-auto w-full max-w-xl pb-14 sm:pb-20">
           <img
-            src="/fotobelo.webp"
+            src="/actualizacion/arte-eventos/presentacion-1.webp"
             alt="Melisa Santa Cruz fotografiando en la Patagonia"
             className="aspect-[4/5] w-[82%] rounded-2xl object-cover shadow-2xl"
             loading="lazy"
             decoding="async"
-            width="1620"
-            height="1080"
+            width="1600"
+            height="2400"
           />
           <img
-            src="/about2.webp"
+            src="/actualizacion/melisa-fotografa.webp"
             alt="Melisa durante una cobertura fotográfica"
             className="absolute bottom-0 right-0 aspect-[4/3] w-[48%] rounded-2xl border-8 border-stone-100 object-cover shadow-xl"
             loading="lazy"
             decoding="async"
-            width="1620"
-            height="1080"
+            width="1200"
+            height="1600"
           />
         </div>
 

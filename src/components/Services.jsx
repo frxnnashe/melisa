@@ -10,9 +10,9 @@ function ServiceCard({ service, featured = false }) {
     >
       <div className={featured ? 'grid gap-8 md:grid-cols-[0.75fr_1.25fr]' : ''}>
         <div>
-          <p className="text-sm uppercase tracking-[0.28em] text-amber-200/80">Desde</p>
           <h3 className="mt-3 font-display text-3xl text-white">{service.title}</h3>
-          <p className="mt-3 text-xl text-amber-100">{service.price}</p>
+          <p className="mt-3 text-lg text-amber-100">{service.price}</p>
+          {service.quote && <p className="mt-2 text-sm text-zinc-300">Consultar cotización según la cobertura.</p>}
         </div>
 
         <div className={featured ? '' : 'mt-6'}>

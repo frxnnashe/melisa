@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import '@testing-library/jest-dom/vitest'
-import { cleanup, render, screen } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import About from './About'
 import Contact from './Contact'
@@ -23,9 +23,9 @@ describe('content sections', () => {
   it('shows the approved prices and services', () => {
     render(<Services />)
 
-    expect(screen.getByText('Desde USD 500')).toBeInTheDocument()
+    expect(screen.getByText('Desde USD 450')).toBeInTheDocument()
     expect(screen.getByText('Desde USD 200')).toBeInTheDocument()
-    expect(screen.getByText('Desde USD 350')).toBeInTheDocument()
+    expect(screen.getByText('Desde USD 250')).toBeInTheDocument()
     expect(screen.getByText('Bodas íntimas o elopements.')).toBeInTheDocument()
   })
 
@@ -49,14 +49,12 @@ describe('content sections', () => {
     expect(screen.getByRole('button', { name: 'Enviar por WhatsApp' })).toBeInTheDocument()
   })
 
-  it('uses lazy video loading and the correct source types', () => {
+  it('only loads a video when the visitor chooses to play it', () => {
     const { container } = render(<DroneSection />)
-    const videos = container.querySelectorAll('video')
-    const sources = container.querySelectorAll('source')
-
-    expect(videos).toHaveLength(2)
-    expect(videos[0]).toHaveAttribute('preload', 'metadata')
-    expect(sources[0]).toHaveAttribute('type', 'video/webm')
-    expect(sources[1]).toHaveAttribute('type', 'video/mp4')
+    expect(container.querySelector('video')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Reproducir Yagra' }))
+    expect(container.querySelectorAll('video')).toHaveLength(1)
+    expect(container.querySelector('video')).toHaveAttribute('preload', 'metadata')
+    expect(container.querySelector('source')).toHaveAttribute('type', 'video/mp4')
   })
 })

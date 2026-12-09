@@ -1,4 +1,4 @@
-import { instagramUrl } from '../data/siteContent'
+import { contactEmail, instagramUrl } from '../data/siteContent'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 
 const footerLinks = [
@@ -6,10 +6,11 @@ const footerLinks = [
   { label: 'Sobre mí', href: '#about' },
   { label: 'Servicios', href: '#services' },
   { label: 'Opiniones', href: '#testimonios' },
+  { label: 'Arte y exposiciones', href: '#arte' },
   { label: 'Contacto', href: '#contacto' },
 ]
 
-const landingMissingSections = new Set(['#portfolio', '#about'])
+const landingMissingSections = new Set(['#portfolio', '#about', '#arte'])
 
 export default function Footer({ homeHrefPrefix = '' }) {
   return (
@@ -41,8 +42,8 @@ export default function Footer({ homeHrefPrefix = '' }) {
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-zinc-200">Contacto</p>
           <address className="mt-4 space-y-2 text-sm not-italic text-zinc-400">
-            <p>Bariloche, Patagonia, Argentina</p>
-            <a className="block hover:text-white" href="mailto:melisasantacruz@gmail.com">melisasantacruz@gmail.com</a>
+            <p>San Carlos de Bariloche, Patagonia, Argentina</p>
+            <a className="block hover:text-white" href={`mailto:${contactEmail}`}>{contactEmail}</a>
             <a
               className="block hover:text-white"
               href={buildWhatsAppUrl('Hola Meli, quisiera hacer una consulta.')}

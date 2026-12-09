@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { instagramUrl, services } from '../data/siteContent'
+import { contactEmail, instagramUrl, services } from '../data/siteContent'
 import { buildContactMessage, buildWhatsAppUrl } from '../utils/whatsapp'
 
 const initialForm = {
@@ -38,9 +38,9 @@ export default function Contact() {
           </p>
 
           <address className="mt-10 space-y-3 not-italic text-zinc-300">
-            <p>Bariloche, Patagonia, Argentina</p>
-            <a className="block hover:text-amber-100" href="mailto:melisasantacruz@gmail.com">
-              melisasantacruz@gmail.com
+            <p>San Carlos de Bariloche, Patagonia, Argentina</p>
+            <a className="block hover:text-amber-100" href={`mailto:${contactEmail}`}>
+              {contactEmail}
             </a>
             <a
               className="block hover:text-amber-100"

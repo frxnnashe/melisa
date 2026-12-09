@@ -4,6 +4,10 @@ import { portfolioCategories, services, weddings } from './siteContent'
 describe('site content from the approved PDF', () => {
   it('keeps only weddings with available approved material', () => {
     expect(weddings.map(({ couple }) => couple)).toEqual([
+      'Poli & Jona',
+      'Belén & Juan',
+      'Estefi & Javo',
+      'Estefi & Nata',
       'Sol & Darko',
       'Marcelo & Michelli',
       'Barby & Luis',
@@ -24,16 +28,16 @@ describe('site content from the approved PDF', () => {
       'Historias de Bodas',
       'Sesiones y Retratos',
       'Cobertura de eventos',
-      'Arquitectura y Producto',
-      'Video & Dron',
+      'Arquitectura y Gastronomía',
+      'Video & Dron Cinematográfico',
     ])
   })
 
   it('uses the prices specified in the PDF', () => {
     expect(services.map(({ price }) => price)).toEqual([
-      'Desde USD 500',
+      'Desde USD 450',
       'Desde USD 200',
-      'Desde USD 350',
+      'Desde USD 250',
     ])
   })
 })

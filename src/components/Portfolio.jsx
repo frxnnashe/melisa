@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import {
+  brandGroups,
+  eventGroups,
   eventImages,
+  landscapeImages,
   momentImages,
   partyImages,
   photoTourUrl,
@@ -10,62 +13,9 @@ import {
   postWeddingImages,
   weddings,
 } from '../data/siteContent'
-import { responsiveImageSrcSet } from '../utils/images'
+import Gallery from './PhotoGallery'
 import Lightbox from './Lightbox'
 
-const toGalleryItems = (images, alt) =>
-  images.map((src, index) => ({ src, alt: `${alt}, fotografía ${index + 1}` }))
-
-const Gallery = ({ images, alt, variant = 'standard', onOpen }) => {
-  const items = toGalleryItems(images, alt)
-  const gridClass =
-    variant === 'wide'
-      ? 'grid-cols-1 md:grid-cols-2'
-      : variant === 'dense'
-        ? 'grid-cols-2 md:grid-cols-4'
-        : 'grid-cols-1 md:grid-cols-3'
-
-  const imageSizes = (index) => {
-    if (variant === 'wide' && index === 0) {
-      return '(min-width: 1280px) 1216px, (min-width: 768px) calc(100vw - 4rem), 100vw'
-    }
-    if (variant === 'wide') {
-      return '(min-width: 1280px) 600px, (min-width: 768px) calc(50vw - 2rem), 100vw'
-    }
-    if (variant === 'dense') {
-      return '(min-width: 1280px) 296px, (min-width: 768px) 25vw, 50vw'
-    }
-    return '(min-width: 1280px) 400px, (min-width: 768px) 33vw, 100vw'
-  }
-
-  return (
-    <div className={`grid gap-3 ${gridClass}`}>
-      {items.map((image, index) => (
-        <button
-          key={image.src}
-          type="button"
-          aria-label={`Ampliar ${image.alt}`}
-          onClick={() => onOpen(items, index)}
-          className={`focus-ring group overflow-hidden bg-zinc-900 text-left ${
-            variant === 'wide' && index === 0 ? 'md:col-span-2' : ''
-          }`}
-        >
-          <img
-            src={image.src}
-            srcSet={responsiveImageSrcSet(image.src, variant === 'wide' && index === 0 ? 1620 : undefined)}
-            alt={image.alt}
-            width="1200"
-            height="800"
-            loading="lazy"
-            decoding="async"
-            sizes={imageSizes(index)}
-            className="aspect-[4/3] h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-        </button>
-      ))}
-    </div>
-  )
-}
 
 const SectionIntro = ({ title, children }) => (
   <div className="mx-auto mb-12 max-w-3xl text-center">
@@ -78,6 +28,26 @@ const Portfolio = () => {
   const [selectedCategory, setSelectedCategory] = useState('bodas')
   const [lightbox, setLightbox] = useState(null)
   const tabRefs = useRef([])
+
+  useEffect(() => {
+    const selectCategory = (value) => {
+      if (portfolioCategories.some((category) => category.id === value)) setSelectedCategory(value)
+    }
+    const fromMenu = (event) => selectCategory(event.detail)
+    const fromHash = () => {
+      const match = window.location.hash.match(/^#portfolio-(.+)$/)
+      if (!match) return
+      selectCategory(match[1])
+      window.requestAnimationFrame(() => document.getElementById('portfolio')?.scrollIntoView?.({ block: 'start' }))
+    }
+    fromHash()
+    window.addEventListener('portfolio-category', fromMenu)
+    window.addEventListener('hashchange', fromHash)
+    return () => {
+      window.removeEventListener('portfolio-category', fromMenu)
+      window.removeEventListener('hashchange', fromHash)
+    }
+  }, [])
 
   useEffect(() => {
     window.dispatchEvent(new CustomEvent('whatsapp-context', { detail: selectedCategory }))
@@ -147,7 +117,7 @@ const Portfolio = () => {
             href={photoTourUrl}
             target="_blank"
             rel="noreferrer"
-            className="focus-ring inline-flex min-h-12 items-center rounded-full border border-white/25 px-6 text-white transition-colors hover:bg-white hover:text-zinc-950"
+            className="focus-ring inline-flex min-h-12 items-center rounded-full border border-white/25 px-6 font-display text-lg text-white transition-colors hover:bg-white hover:text-zinc-950"
           >
             Conocer Bariloche Foto Tour
           </a>
@@ -188,6 +158,11 @@ const Portfolio = () => {
             </article>
           ))}
       </section>
+
+      <section className="space-y-8">
+        <SectionIntro title="Paisajes para tu sesión">Lagos, bosques, estepa y montañas de la Patagonia a lo largo del año.</SectionIntro>
+        <Gallery images={landscapeImages} alt="Paisajes patagónicos para una sesión fotográfica" variant="dense" onOpen={openLightbox} />
+      </section>
     </div>
   )
 
@@ -196,7 +171,16 @@ const Portfolio = () => {
       <SectionIntro title="Fotografía de eventos">
         Realizamos una cobertura completa para grandes eventos corporativos, eventos personalizados, aniversarios y cumpleaños de 15. El equipo integra fotografía, filmmaker, video tradicional, video en vivo y dron.
       </SectionIntro>
-      <Gallery images={eventImages} alt="Cobertura profesional de eventos en Bariloche" variant="dense" onOpen={openLightbox} />
+      {eventGroups.map((group) => (
+        <article key={group.title} className="space-y-6">
+          <h4 className="font-display text-3xl">{group.title}</h4>
+          <Gallery images={group.images} alt={`${group.title}, fotografía de Melisa Santa Cruz`} onOpen={openLightbox} />
+        </article>
+      ))}
+      <details className="border-t border-white/15 pt-7">
+        <summary className="focus-ring cursor-pointer py-3 text-lg">Más coberturas de eventos</summary>
+        <div className="mt-6"><Gallery images={eventImages} alt="Cobertura profesional de eventos en Bariloche" variant="dense" onOpen={openLightbox} /></div>
+      </details>
     </div>
   )
 
@@ -216,12 +200,19 @@ const Portfolio = () => {
     bodas: renderWeddings,
     retratos: renderPortraits,
     eventos: renderEvents,
-    producto: () => renderUnavailable(
-      'Arquitectura y Producto',
-      'La galería se publicará cuando esté disponible una selección completa de trabajos.',
+    producto: () => (
+      <div className="space-y-16">
+        <SectionIntro title="Arquitectura y Gastronomía">Fotografía de espacios, ambientación y propuestas gastronómicas.</SectionIntro>
+        {brandGroups.map((group) => (
+          <article key={group.title} className="space-y-6">
+            <h4 className="font-display text-3xl">{group.title}</h4>
+            <Gallery images={group.images} alt={`${group.title}, fotografía para marcas`} variant="art" onOpen={openLightbox} />
+          </article>
+        ))}
+      </div>
     ),
     drone: () => renderUnavailable(
-      'Video & Dron',
+      'Video & Dron Cinematográfico',
       'Perspectivas aéreas y narrativa cinematográfica sobre los paisajes de la Patagonia.',
       '#drone',
     ),
@@ -248,7 +239,7 @@ const Portfolio = () => {
               tabIndex={selectedCategory === category.id ? 0 : -1}
               onClick={() => setSelectedCategory(category.id)}
               onKeyDown={(event) => handleTabKeyDown(event, index)}
-              className={`focus-ring shrink-0 rounded-full border px-5 py-2.5 text-sm transition-colors ${
+              className={`focus-ring shrink-0 rounded-full border px-5 py-2.5 font-display text-lg transition-colors ${
                 selectedCategory === category.id
                   ? 'border-white bg-white text-zinc-950'
                   : 'border-white/20 text-zinc-300 hover:border-white/50 hover:text-white'

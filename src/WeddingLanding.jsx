@@ -4,7 +4,7 @@ import Footer from './components/Footer'
 import Services from './components/Services'
 import SocialProof from './components/SocialProof'
 import { instagramUrl, weddings } from './data/siteContent'
-import { responsiveImageSrcSet } from './utils/images'
+import { imageDimensions, responsiveImageSrcSet } from './utils/images'
 
 export default function WeddingLanding() {
   return (
@@ -27,10 +27,12 @@ export default function WeddingLanding() {
         <section className="relative grid min-h-[100dvh] place-items-center overflow-hidden px-5 py-32 text-center sm:px-8">
           <img
             src="/hero/hero-1.webp"
+            srcSet={responsiveImageSrcSet('/hero/hero-1.webp')}
+            sizes="100vw"
             alt="Boda en un paisaje de la Patagonia"
             className="absolute inset-0 h-full w-full object-cover"
-            width="2200"
-            height="1467"
+            width={imageDimensions('/hero/hero-1.webp')?.width ?? 2200}
+            height={imageDimensions('/hero/hero-1.webp')?.height ?? 1467}
             fetchPriority="high"
           />
           <div className="absolute inset-0 bg-zinc-950/65" />

@@ -18,7 +18,6 @@ export default function SocialProof() {
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div>
-            <p className="text-sm uppercase tracking-[0.3em] text-amber-800">Experiencias reales</p>
             <h2 className="mt-4 font-display text-4xl leading-tight sm:text-5xl">Opiniones de parejas</h2>
             <p className="mt-5 max-w-lg text-base leading-7 text-zinc-700">
               La confianza y la comodidad forman parte de cada cobertura, desde la primera conversación hasta la
@@ -41,6 +40,7 @@ export default function SocialProof() {
             <blockquote className="mt-7 font-display text-2xl leading-relaxed text-zinc-100 sm:text-3xl">
               “{review.text}”
             </blockquote>
+            {review.sourceImage && <a href={review.sourceImage} target="_blank" rel="noreferrer" className="focus-ring mt-5 inline-block text-sm text-amber-100 underline underline-offset-4">Leer la reseña original</a>}
             <div className="mt-8 flex items-end justify-between gap-5 border-t border-white/10 pt-6">
               <div>
                 <p className="font-semibold">{review.name}</p>

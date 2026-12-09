@@ -11,12 +11,12 @@ describe('SocialProof', () => {
     render(<SocialProof />)
 
     expect(screen.getByRole('heading', { name: 'Opiniones de parejas' })).toBeInTheDocument()
-    expect(screen.getByText('Natalia')).toBeInTheDocument()
+    expect(screen.getByText('Belén')).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: 'Siguiente opinión' }))
 
-    expect(screen.getByText('Sol & Darko')).toBeInTheDocument()
-    expect(screen.queryByText('Natalia')).not.toBeInTheDocument()
+    expect(screen.getByText('Natalia')).toBeInTheDocument()
+    expect(screen.queryByText('Belén')).not.toBeInTheDocument()
   })
 
   it('links to Google reviews and uses optimized award images', () => {

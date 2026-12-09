@@ -1,0 +1,612 @@
+{
+  "/hero/hero-1.webp": {
+    "width": 2200,
+    "height": 1650,
+    "collage": false
+  },
+  "/hero/hero-2.webp": {
+    "width": 2200,
+    "height": 1356,
+    "collage": false
+  },
+  "/hero/hero-3.webp": {
+    "width": 2200,
+    "height": 1467,
+    "collage": false
+  },
+  "/hero/hero-4.webp": {
+    "width": 2200,
+    "height": 1467,
+    "collage": false
+  },
+  "/hero/hero-5.webp": {
+    "width": 2200,
+    "height": 1467,
+    "collage": false
+  },
+  "/hero/hero-6.webp": {
+    "width": 2200,
+    "height": 1650,
+    "collage": false
+  },
+  "/hero/hero-7.webp": {
+    "width": 2200,
+    "height": 1467,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-1.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-2.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-3.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-4.webp": {
+    "width": 1607,
+    "height": 3000,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-5.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/poli-jona-6.webp": {
+    "width": 1800,
+    "height": 3200,
+    "collage": true
+  },
+  "/actualizacion/poli-jona-7.webp": {
+    "width": 1800,
+    "height": 1800,
+    "collage": true
+  },
+  "/actualizacion/belen-juan-1.webp": {
+    "width": 1800,
+    "height": 1125,
+    "collage": true
+  },
+  "/actualizacion/belen-juan-2.webp": {
+    "width": 1800,
+    "height": 1125,
+    "collage": true
+  },
+  "/actualizacion/belen-juan-3.webp": {
+    "width": 1800,
+    "height": 1125,
+    "collage": true
+  },
+  "/actualizacion/belen-juan-4.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/belen-juan-5.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/belen-juan-6.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-javo-1.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-javo-2.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-javo-3.webp": {
+    "width": 1800,
+    "height": 1196,
+    "collage": false
+  },
+  "/actualizacion/estefi-javo-4.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-javo-5.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-1.webp": {
+    "width": 1800,
+    "height": 2175,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-2.webp": {
+    "width": 1800,
+    "height": 1721,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-3.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-4.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-5.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-6.webp": {
+    "width": 1800,
+    "height": 2669,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-7.webp": {
+    "width": 1800,
+    "height": 2700,
+    "collage": false
+  },
+  "/actualizacion/estefi-nata-8.webp": {
+    "width": 1800,
+    "height": 1200,
+    "collage": false
+  },
+  "/actualizacion/premio-2025.webp": {
+    "width": 620,
+    "height": 869,
+    "collage": false
+  },
+  "/actualizacion/premio-2024.webp": {
+    "width": 1080,
+    "height": 1350,
+    "collage": false
+  },
+  "/actualizacion/resena-belen.webp": {
+    "width": 702,
+    "height": 1145,
+    "collage": false
+  },
+  "/actualizacion/resena-nahir.webp": {
+    "width": 1080,
+    "height": 1920,
+    "collage": false
+  },
+  "/actualizacion/melisa-fotografa.webp": {
+    "width": 1200,
+    "height": 1600,
+    "collage": false
+  },
+  "/actualizacion/retratos/propuesta-1.webp": {
+    "width": 1600,
+    "height": 1074,
+    "collage": false
+  },
+  "/actualizacion/retratos/propuesta-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/propuesta-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/propuesta-4.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/personales-1.webp": {
+    "width": 1600,
+    "height": 2844,
+    "collage": true
+  },
+  "/actualizacion/retratos/personales-2.webp": {
+    "width": 1600,
+    "height": 2844,
+    "collage": true
+  },
+  "/actualizacion/retratos/personales-3.webp": {
+    "width": 1600,
+    "height": 1050,
+    "collage": false
+  },
+  "/actualizacion/retratos/personales-4.webp": {
+    "width": 1600,
+    "height": 2195,
+    "collage": false
+  },
+  "/actualizacion/retratos/primavera-1.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/primavera-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/primavera-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-1.webp": {
+    "width": 1600,
+    "height": 1072,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-4.webp": {
+    "width": 1600,
+    "height": 1439,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-5.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-6.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-7.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/verano-8.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-1.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-2.webp": {
+    "width": 1600,
+    "height": 2071,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-4.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-5.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-6.webp": {
+    "width": 1600,
+    "height": 1152,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-7.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/otono-8.webp": {
+    "width": 1600,
+    "height": 1050,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-1.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-4.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-5.webp": {
+    "width": 1600,
+    "height": 2363,
+    "collage": false
+  },
+  "/actualizacion/retratos/invierno-6.webp": {
+    "width": 1600,
+    "height": 2328,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-1.webp": {
+    "width": 1600,
+    "height": 2400,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-2.webp": {
+    "width": 1600,
+    "height": 1026,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-3.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-4.webp": {
+    "width": 1600,
+    "height": 2400,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-5.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-6.webp": {
+    "width": 1600,
+    "height": 1068,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-7.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-8.webp": {
+    "width": 1600,
+    "height": 1009,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-9.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-10.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-11.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-12.webp": {
+    "width": 1600,
+    "height": 955,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-13.webp": {
+    "width": 1600,
+    "height": 476,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-14.webp": {
+    "width": 1600,
+    "height": 320,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-15.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-16.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-17.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-18.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-19.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/retratos/paisajes-20.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/arte-1.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/arte-2.webp": {
+    "width": 1600,
+    "height": 2133,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/arte-3.webp": {
+    "width": 1600,
+    "height": 1087,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/arte-4.webp": {
+    "width": 1600,
+    "height": 2130,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/exposiciones-1.webp": {
+    "width": 1357,
+    "height": 1734,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/exposiciones-2.webp": {
+    "width": 640,
+    "height": 667,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/paisajes-1.webp": {
+    "width": 1600,
+    "height": 889,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/paisajes-2.webp": {
+    "width": 1600,
+    "height": 713,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espectaculos-1.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espectaculos-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espectaculos-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espectaculos-4.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espectaculos-5.webp": {
+    "width": 1600,
+    "height": 2844,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/nieve-1.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/nieve-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/nieve-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/nieve-4.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/nieve-5.webp": {
+    "width": 1600,
+    "height": 2133,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/encuentros-1.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/encuentros-2.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/encuentros-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/encuentros-4.webp": {
+    "width": 1600,
+    "height": 2844,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/marcas-1.webp": {
+    "width": 1600,
+    "height": 1066,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/marcas-2.webp": {
+    "width": 1600,
+    "height": 1264,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/marcas-3.webp": {
+    "width": 1600,
+    "height": 1067,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/espacios-1.webp": {
+    "width": 1600,
+    "height": 982,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/espacios-2.webp": {
+    "width": 1600,
+    "height": 973,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/gastronomia-1.webp": {
+    "width": 1600,
+    "height": 1018,
+    "collage": true
+  },
+  "/actualizacion/arte-eventos/gastronomia-2.webp": {
+    "width": 1600,
+    "height": 1325,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/gastronomia-3.webp": {
+    "width": 1600,
+    "height": 2049,
+    "collage": false
+  },
+  "/actualizacion/arte-eventos/presentacion-1.webp": {
+    "width": 1600,
+    "height": 2400,
+    "collage": false
+  }
+}

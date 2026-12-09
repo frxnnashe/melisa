@@ -1,0 +1,76 @@
+[
+  {
+    "id": "yagra",
+    "title": "Yagra",
+    "group": "marcas",
+    "src": "/videos/yagra.mp4",
+    "poster": "/videos/yagra-poster.webp",
+    "vertical": false,
+    "type": "video/mp4"
+  },
+  {
+    "id": "poli-jona-drone",
+    "title": "Poli y Jona, una boda desde el aire",
+    "group": "bodas",
+    "src": "/videos/poli-jona-drone.mp4",
+    "poster": "/videos/poli-jona-drone-poster.webp",
+    "vertical": false,
+    "type": "video/mp4"
+  },
+  {
+    "id": "ach-oficina",
+    "title": "ACH Construcciones, nueva oficina",
+    "group": "proyectos",
+    "href": "https://achconstrucciones.com.ar/",
+    "src": "/videos/ach-oficina.mp4",
+    "poster": "/videos/ach-oficina-poster.webp",
+    "vertical": true,
+    "type": "video/mp4"
+  },
+  {
+    "id": "ach-proyecto",
+    "title": "ACH Construcciones, proyecto audiovisual",
+    "group": "proyectos",
+    "href": "https://achconstrucciones.com.ar/",
+    "src": "/videos/ach-proyecto.mp4",
+    "poster": "/videos/ach-proyecto-poster.webp",
+    "vertical": false,
+    "type": "video/mp4"
+  },
+  {
+    "id": "palm",
+    "title": "PALM",
+    "group": "marcas",
+    "src": "/videos/palm.mp4",
+    "poster": "/videos/palm-poster.webp",
+    "vertical": false,
+    "type": "video/mp4"
+  },
+  {
+    "id": "paisajes",
+    "title": "Paisajes de la Patagonia",
+    "group": "paisajes",
+    "src": "/videos/paisajes.mp4",
+    "poster": "/videos/paisajes-poster.webp",
+    "vertical": false,
+    "type": "video/mp4"
+  },
+  {
+    "id": "clip-1",
+    "title": "Clip audiovisual",
+    "group": "clips",
+    "src": "/videos/clip-1.mp4",
+    "poster": "/videos/clip-1-poster.webp",
+    "vertical": true,
+    "type": "video/mp4"
+  },
+  {
+    "id": "clip-2",
+    "title": "Clip de un proyecto",
+    "group": "clips",
+    "src": "/videos/clip-2.mp4",
+    "poster": "/videos/clip-2-poster.webp",
+    "vertical": true,
+    "type": "video/mp4"
+  }
+]

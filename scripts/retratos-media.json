@@ -1,0 +1,373 @@
+[
+  {
+    "source": "00 PEDIDA DE MANO  (1).jpg",
+    "target": "/actualizacion/retratos/propuesta-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "00 PEDIDA DE MANO  (2).jpg",
+    "target": "/actualizacion/retratos/propuesta-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Ale y Bed-7.jpg",
+    "target": "/actualizacion/retratos/propuesta-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_1792-2.jpg",
+    "target": "/actualizacion/retratos/propuesta-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "20261023_231316-COLLAGE.jpg",
+    "target": "/actualizacion/retratos/personales-1.webp",
+    "collage": true,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "20261023_231554-COLLAGE.jpg",
+    "target": "/actualizacion/retratos/personales-2.webp",
+    "collage": true,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "bodas patagonia-2.jpg",
+    "target": "/actualizacion/retratos/personales-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "bodas patagonia-3.jpg",
+    "target": "/actualizacion/retratos/personales-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_1348.JPG",
+    "target": "/actualizacion/retratos/primavera-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-19.jpg",
+    "target": "/actualizacion/retratos/primavera-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "PRE-Bodas S Y F-2.JPG",
+    "target": "/actualizacion/retratos/primavera-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Cari y horacio-82.JPG",
+    "target": "/actualizacion/retratos/verano-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Dia de Velero (194).JPG",
+    "target": "/actualizacion/retratos/verano-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC-37.JPG",
+    "target": "/actualizacion/retratos/verano-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "msc 01 (124).jpg",
+    "target": "/actualizacion/retratos/verano-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_1852.jpg",
+    "target": "/actualizacion/retratos/verano-5.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-17.jpg",
+    "target": "/actualizacion/retratos/verano-6.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-9.jpg",
+    "target": "/actualizacion/retratos/verano-7.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Bariloche-111.jpg",
+    "target": "/actualizacion/retratos/verano-8.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-4.jpg",
+    "target": "/actualizacion/retratos/otono-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-13.jpg",
+    "target": "/actualizacion/retratos/otono-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_8802.JPG",
+    "target": "/actualizacion/retratos/otono-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "niki (1).JPG",
+    "target": "/actualizacion/retratos/otono-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Franciely  &  Anderson-23 - copia.jpg",
+    "target": "/actualizacion/retratos/otono-5.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "Franciely  &  Anderson-5.jpg",
+    "target": "/actualizacion/retratos/otono-6.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "PRE-Bodas S Y F-10.JPG",
+    "target": "/actualizacion/retratos/otono-7.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "bodas patagonia.jpg",
+    "target": "/actualizacion/retratos/otono-8.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_1262.jpg",
+    "target": "/actualizacion/retratos/invierno-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_4656.JPG",
+    "target": "/actualizacion/retratos/invierno-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MS1_4976.JPG",
+    "target": "/actualizacion/retratos/invierno-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MS1_5053.JPG",
+    "target": "/actualizacion/retratos/invierno-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_9960.jpg",
+    "target": "/actualizacion/retratos/invierno-5.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "bodas patagonia-4.jpg",
+    "target": "/actualizacion/retratos/invierno-6.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "01 (15).JPG",
+    "target": "/actualizacion/retratos/paisajes-1.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_0081.jpg",
+    "target": "/actualizacion/retratos/paisajes-2.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_0857.jpg",
+    "target": "/actualizacion/retratos/paisajes-3.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_2017.JPG",
+    "target": "/actualizacion/retratos/paisajes-4.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_3809.jpg",
+    "target": "/actualizacion/retratos/paisajes-5.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_4595.JPG",
+    "target": "/actualizacion/retratos/paisajes-6.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MEL_8159.JPG",
+    "target": "/actualizacion/retratos/paisajes-7.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MS1_0861.JPG",
+    "target": "/actualizacion/retratos/paisajes-8.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MS1_1989.JPG",
+    "target": "/actualizacion/retratos/paisajes-9.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MS1_7575.JPG",
+    "target": "/actualizacion/retratos/paisajes-10.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_0918.jpg",
+    "target": "/actualizacion/retratos/paisajes-11.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_1159-3 (2).jpg",
+    "target": "/actualizacion/retratos/paisajes-12.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_1216.jpg",
+    "target": "/actualizacion/retratos/paisajes-13.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_3145-Pano.jpg",
+    "target": "/actualizacion/retratos/paisajes-14.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_3183.jpg",
+    "target": "/actualizacion/retratos/paisajes-15.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_4510.jpg",
+    "target": "/actualizacion/retratos/paisajes-16.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "MSC_9103.jpg",
+    "target": "/actualizacion/retratos/paisajes-17.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "paisajes.jpg",
+    "target": "/actualizacion/retratos/paisajes-18.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-11.jpg",
+    "target": "/actualizacion/retratos/paisajes-19.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  },
+  {
+    "source": "SESIONES-12.jpg",
+    "target": "/actualizacion/retratos/paisajes-20.webp",
+    "collage": false,
+    "width": 1600,
+    "quality": 78
+  }
+]
