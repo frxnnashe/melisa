@@ -7,13 +7,13 @@ export const navigation = [
 ]
 
 export const heroImages = [
-  '/hero/hero-1.webp',
+  '/hero/hero-7.webp',
   '/hero/hero-2.webp',
   '/hero/hero-3.webp',
   '/hero/hero-4.webp',
   '/hero/hero-5.webp',
   '/hero/hero-6.webp',
-  '/hero/hero-7.webp',
+  '/hero/hero-1.webp',
 ]
 
 export const portfolioCategories = [

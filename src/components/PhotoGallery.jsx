@@ -3,6 +3,8 @@ import { imageDimensions, responsiveImageSrcSet } from '../utils/images'
 export default function PhotoGallery({ images, alt, variant = 'standard', onOpen }) {
   const items = images.map((src, index) => ({ src, alt: `${alt}, fotografía ${index + 1}` }))
   const columns = variant === 'dense' ? 'grid-cols-2 md:grid-cols-4' : variant === 'wide' ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 md:grid-cols-3'
+  const masonry = variant === 'art' || images.some((src) => imageDimensions(src)?.collage)
+  const masonryColumns = variant === 'dense' ? 'columns-2 md:columns-4' : variant === 'standard' ? 'columns-1 md:columns-3' : 'columns-1 md:columns-2'
 
   const sizes = (index) => {
     if (variant === 'art') return '(min-width: 1280px) 570px, (min-width: 768px) 50vw, 100vw'
@@ -13,17 +15,17 @@ export default function PhotoGallery({ images, alt, variant = 'standard', onOpen
   }
 
   return (
-    <div className={variant === 'art' ? 'grid grid-cols-1 gap-3 md:block md:columns-2' : `grid items-start gap-3 ${columns}`}>
+    <div className={masonry ? `gap-3 ${masonryColumns}` : `grid items-start gap-3 ${columns}`}>
       {items.map((image, index) => {
         const dimensions = imageDimensions(image.src)
-        const natural = dimensions?.collage || variant === 'art'
+        const natural = masonry
         return (
           <button
             key={image.src}
             type="button"
             aria-label={`Ampliar ${image.alt}`}
             onClick={() => onOpen(items, index)}
-            className={`focus-ring group overflow-hidden bg-zinc-900 text-left ${variant === 'wide' && index === 0 ? 'md:col-span-2' : ''} ${variant === 'art' ? 'md:mb-3 md:block md:w-full md:break-inside-avoid' : ''}`}
+            className={`focus-ring group overflow-hidden bg-zinc-900 text-left ${!masonry && variant === 'wide' && index === 0 ? 'md:col-span-2' : ''} ${masonry ? 'mb-3 block w-full break-inside-avoid' : ''}`}
           >
             <img
               src={image.src}

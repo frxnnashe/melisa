@@ -7,10 +7,17 @@ export default function Hero() {
   const [index, setIndex] = useState(0)
 
   useEffect(() => {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return
     const timer = window.setInterval(() => setIndex((current) => (current + 1) % heroImages.length), 6000)
     return () => window.clearInterval(timer)
   }, [])
+
+  useEffect(() => {
+    const nextSource = heroImages[(index + 1) % heroImages.length]
+    const nextImage = new Image()
+    nextImage.sizes = '100vw'
+    nextImage.srcset = responsiveImageSrcSet(nextSource)
+    nextImage.src = nextSource
+  }, [index])
 
   return (
     <header id="inicio" className="relative min-h-[100dvh] bg-zinc-950 text-white">

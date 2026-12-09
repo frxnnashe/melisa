@@ -5,7 +5,7 @@
   {"source":"Bodas-8.jpg","target":"/hero/hero-4.webp","width":2200},
   {"source":"bodas patagonia-2.jpg","target":"/hero/hero-5.webp","width":2200},
   {"source":"bodas patagonia-8.jpg","target":"/hero/hero-6.webp","width":2200},
-  {"source":"bodaspatagonia (6).jpg","target":"/hero/hero-7.webp","width":2200},
+  {"source":"bodaspatagonia (6).jpg","target":"/hero/hero-7.webp","width":1920,"quality":74},
   {"source":"BODA P & J 1-parte-8.jpg","target":"/actualizacion/poli-jona-1.webp"},
   {"source":"BODA P & J 1-parte-32.jpg","target":"/actualizacion/poli-jona-2.webp"},
   {"source":"BODA P & J 1-parte-39.jpg","target":"/actualizacion/poli-jona-3.webp"},
