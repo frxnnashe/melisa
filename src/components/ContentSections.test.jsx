@@ -42,6 +42,7 @@ describe('content sections', () => {
     render(<Contact />)
 
     expect(screen.getByLabelText('Nombre completo')).toBeInTheDocument()
+    expect(screen.getByText(/comentanos la experiencia que imaginás/)).toBeInTheDocument()
     expect(screen.getByLabelText('Email')).toBeInTheDocument()
     expect(screen.getByLabelText('Servicio')).toBeInTheDocument()
     expect(screen.getByText(/Bariloche, Patagonia, Argentina/i)).toBeInTheDocument()
@@ -52,6 +53,8 @@ describe('content sections', () => {
   it('only loads a video when the visitor chooses to play it', () => {
     const { container } = render(<DroneSection />)
     expect(container.querySelector('video')).toBeNull()
+    expect(screen.getByRole('link', { name: 'Conocer el proyecto' })).toHaveAttribute('href', 'https://achconstrucciones.com.ar/')
+    expect(screen.getAllByRole('button', { name: /^Reproducir/ })).toHaveLength(8)
     fireEvent.click(screen.getByRole('button', { name: 'Reproducir Yagra' }))
     expect(container.querySelectorAll('video')).toHaveLength(1)
     expect(container.querySelector('video')).toHaveAttribute('preload', 'metadata')

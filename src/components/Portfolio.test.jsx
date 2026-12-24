@@ -17,6 +17,8 @@ describe('Portfolio', () => {
     expect(screen.getByRole('tab', { name: 'Video & Dron Cinematográfico' })).toBeInTheDocument()
 
     expect(screen.getByText('Sol & Darko')).toBeInTheDocument()
+    expect(screen.getAllByAltText(/Ailen & Otto/)).toHaveLength(4)
+    expect(screen.queryByText('Willi & Mili')).not.toBeInTheDocument()
     expect(screen.getByText('Marcelo & Michelli')).toBeInTheDocument()
     expect(screen.getByText('Emma & Dante')).toBeInTheDocument()
     expect(screen.queryByText('Taty & Eloy')).not.toBeInTheDocument()
@@ -36,6 +38,8 @@ describe('Portfolio', () => {
       screen.getByText(/tours fotográficos, books y pedidas de mano/i),
     ).toBeInTheDocument()
     expect(screen.queryByText('Sol & Darko')).not.toBeInTheDocument()
+    expect(screen.getAllByAltText(/Willi & Mili/)).toHaveLength(6)
+    expect(screen.getByText('Circuito Chico, Bariloche')).toBeInTheDocument()
   })
 
   it('supports arrow-key navigation between tabs', () => {

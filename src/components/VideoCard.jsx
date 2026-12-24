@@ -1,10 +1,10 @@
 import { useState } from 'react'
 
-export default function VideoCard({ video }) {
+export default function VideoCard({ video, caption = video.title }) {
   const [playing, setPlaying] = useState(false)
   const aspect = video.vertical ? 'aspect-[9/16]' : 'aspect-video'
   return (
-    <figure className="min-w-0">
+    <figure className={video.vertical ? 'mx-auto w-full min-w-0 max-w-xs' : 'min-w-0'}>
       <div className={`mx-auto overflow-hidden rounded-2xl bg-zinc-900 ${video.vertical ? 'max-w-xs' : ''}`}>
         {playing ? (
           <video className={`${aspect} w-full object-contain`} controls autoPlay playsInline preload="metadata" poster={video.poster} aria-label={video.title}>
@@ -23,8 +23,7 @@ export default function VideoCard({ video }) {
           </button>
         )}
       </div>
-      <figcaption className="mt-4 font-display text-xl leading-snug">{video.title}</figcaption>
-      {video.href && <a href={video.href} target="_blank" rel="noreferrer" className="focus-ring mt-2 inline-block text-sm underline underline-offset-4">Conocer el proyecto</a>}
+      <figcaption className="mt-4 font-display text-xl leading-snug">{caption}</figcaption>
     </figure>
   )
 }

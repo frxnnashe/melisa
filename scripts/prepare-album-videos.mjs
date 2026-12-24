@@ -11,8 +11,8 @@ const items = [
   { file: 'ACH VIDEO.mp4', id: 'ach-proyecto', title: 'ACH Construcciones, proyecto audiovisual', group: 'proyectos', href: 'https://achconstrucciones.com.ar/' },
   { file: 'Video PALM 01.MOV', id: 'palm', title: 'PALM', group: 'marcas' },
   { file: 'VIDEO WEB PAISAJES .mp4', id: 'paisajes', title: 'Paisajes de la Patagonia', group: 'paisajes' },
-  { file: 'WhatsApp Video 2025-07-04 at 18.56.18.mp4', id: 'clip-1', title: 'Clip audiovisual', group: 'clips' },
-  { file: 'WhatsApp Video 2026-05-22 at 18.47.14.mp4', id: 'clip-2', title: 'Clip de un proyecto', group: 'clips' },
+  { file: 'WhatsApp Video 2025-07-04 at 18.56.18.mp4', id: 'clip-1', title: 'ACH Construcciones, nuevo lanzamiento', group: 'clips' },
+  { file: 'WhatsApp Video 2026-05-22 at 18.47.14.mp4', id: 'clip-2', title: 'Yagra, nueva sucursal', group: 'clips' },
 ]
 await mkdir('public/videos', { recursive: true })
 const results = []

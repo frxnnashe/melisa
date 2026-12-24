@@ -26,6 +26,12 @@ export const portfolioCategories = [
 
 export const weddings = [
   {
+    couple: 'Ailen & Otto',
+    location: 'Patagonia Argentina',
+    variant: 'art',
+    images: [3, 1, 4, 2].map((number) => `/album-2112/ailen-otto-${number}.webp`),
+  },
+  {
     couple: 'Poli & Jona',
     location: 'Club Suizo, Bariloche',
     images: Array.from({ length: 7 }, (_, index) => `/actualizacion/poli-jona-${index + 1}.webp`),
@@ -72,6 +78,7 @@ export const weddings = [
 ]
 
 export const partyImages = [
+  ...Array.from({ length: 4 }, (_, index) => `/album-2112/fiesta-${index + 1}.webp`),
   ...Array.from({ length: 5 }, (_, index) => `/fiesta-${index + 1}.webp`),
   ...Array.from({ length: 6 }, (_, index) => `/album/fiesta-${index + 1}.webp`),
 ]
@@ -87,6 +94,11 @@ export const postWeddingImages = [
 ]
 
 export const portraitGroups = [
+  {
+    title: 'Willi & Mili',
+    description: 'Circuito Chico, Bariloche',
+    images: Array.from({ length: 6 }, (_, index) => `/album-2112/willi-mili-${index + 1}.webp`),
+  },
   {
     title: 'Parejas, familias y retratos',
     description: 'Una mirada personal para cada historia.',
@@ -122,6 +134,11 @@ export const portraitGroups = [
 export const landscapeImages = Array.from({ length: 20 }, (_, index) => `/actualizacion/retratos/paisajes-${index + 1}.webp`)
 
 export const portraitLocations = [
+  {
+    title: 'Lagos y montañas',
+    description: 'Vistas panorámicas desde la costa y los miradores.',
+    images: Array.from({ length: 3 }, (_, index) => `/album-2112/locaciones-${index + 1}.webp`),
+  },
   {
     title: 'Circuito Chico',
     description: 'Bahía López, Punto Panorámico y Golf de Llao Llao.',

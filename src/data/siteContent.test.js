@@ -4,6 +4,7 @@ import { portfolioCategories, services, weddings } from './siteContent'
 describe('site content from the approved PDF', () => {
   it('keeps only weddings with available approved material', () => {
     expect(weddings.map(({ couple }) => couple)).toEqual([
+      'Ailen & Otto',
       'Poli & Jona',
       'Belén & Juan',
       'Estefi & Javo',

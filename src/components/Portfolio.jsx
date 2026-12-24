@@ -91,7 +91,7 @@ const Portfolio = () => {
             <h4 className="font-display text-3xl text-white md:text-4xl">{wedding.couple}</h4>
             <p className="mt-1 text-sm text-zinc-400">{wedding.location}</p>
           </header>
-          <Gallery images={wedding.images} alt={`${wedding.couple}, boda en ${wedding.location}`} onOpen={openLightbox} />
+          <Gallery images={wedding.images} variant={wedding.variant} alt={`${wedding.couple}, boda en ${wedding.location}`} onOpen={openLightbox} />
         </article>
       ))}
 

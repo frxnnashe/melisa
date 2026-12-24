@@ -33,8 +33,7 @@ export default function Contact() {
           <p className="text-sm uppercase tracking-[0.3em] text-amber-200/80">Contacto</p>
           <h2 className="mt-4 font-display text-4xl leading-tight sm:text-5xl">Contame tu historia</h2>
           <p className="mt-6 max-w-md text-base leading-7 text-zinc-300">
-            Compartime la fecha, el lugar y la experiencia que imaginás. Te responderé con una propuesta pensada para
-            ese momento.
+            Compartí la fecha, el lugar y comentanos la experiencia que imaginás, y te realizamos una propuesta personalizada.
           </p>
 
           <address className="mt-10 space-y-3 not-italic text-zinc-300">
