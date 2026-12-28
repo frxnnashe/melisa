@@ -1,7 +1,7 @@
 import { imageDimensions, responsiveImageSrcSet } from '../utils/images'
 
 export default function PhotoGallery({ images, alt, variant = 'standard', onOpen }) {
-  const items = images.map((src, index) => ({ src, alt: `${alt}, fotografía ${index + 1}` }))
+  const items = images.map((src, index) => ({ src, caption: alt, alt: `${alt}, fotografía ${index + 1}` }))
   const columns = variant === 'dense' ? 'grid-cols-2 md:grid-cols-4' : variant === 'wide' ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 md:grid-cols-3'
   const masonry = variant === 'art' || images.some((src) => imageDimensions(src)?.collage)
   const masonryColumns = variant === 'dense' ? 'columns-2 md:columns-4' : variant === 'standard' ? 'columns-1 md:columns-3' : 'columns-1 md:columns-2'

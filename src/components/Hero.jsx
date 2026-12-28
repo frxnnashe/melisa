@@ -3,6 +3,11 @@ import { heroImages, instagramUrl } from '../data/siteContent'
 import SiteNavigation from './SiteNavigation'
 import { imageDimensions, responsiveImageSrcSet } from '../utils/images'
 
+const mobileFraming = {
+  '/hero/hero-2.webp': 'max-md:object-[20%_center]',
+  '/hero/hero-6.webp': 'max-md:object-[31%_center] max-md:max-h-[165vw] max-md:[mask-image:linear-gradient(black_75%,transparent)]',
+}
+
 export default function Hero() {
   const [index, setIndex] = useState(0)
 
@@ -30,12 +35,12 @@ export default function Hero() {
         width={imageDimensions(heroImages[index])?.width ?? 2200}
         height={imageDimensions(heroImages[index])?.height ?? 1467}
         fetchPriority={index === 0 ? 'high' : 'auto'}
-        className="animate-hero-fade absolute inset-0 h-full w-full object-cover"
+        className={`animate-hero-fade absolute inset-0 h-full w-full object-cover ${mobileFraming[heroImages[index]] ?? ''}`}
       />
       <div className="absolute inset-0 bg-black/45" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/35" />
       <SiteNavigation />
-      <div className="relative z-20 mx-auto flex min-h-[calc(100dvh-5rem)] max-w-7xl flex-col justify-end px-5 pb-10 md:px-8 md:pb-14">
+      <div className="relative z-20 mx-auto flex min-h-[calc(100dvh-5rem)] max-w-7xl flex-col justify-end px-5 pb-10 max-[510px]:pb-20 md:px-8 md:pb-14">
         <div className="max-w-3xl">
           <h2 className="font-display text-5xl font-normal leading-tight tracking-tight md:text-7xl">Historias auténticas</h2>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-white md:text-lg">

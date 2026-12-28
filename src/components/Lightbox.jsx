@@ -111,13 +111,13 @@ const Lightbox = ({ images, initialIndex, onClose }) => {
         <img
           key={image.src}
           src={image.src}
-          alt={image.alt}
+          alt={image.caption ?? image.alt}
           width={imageDimensions(image.src)?.width ?? 1800}
           height={imageDimensions(image.src)?.height ?? 1200}
           className="animate-hero-fade h-auto max-h-[82dvh] w-auto max-w-full object-contain"
         />
         <figcaption className="text-center text-sm text-white/75">
-          {image.alt} <span aria-hidden="true">({index + 1}/{images.length})</span>
+          {image.caption ?? image.alt}
         </figcaption>
       </figure>
     </div>

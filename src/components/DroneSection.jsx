@@ -16,9 +16,10 @@ export default function DroneSection() {
             Servicio de dron cinematográfico. Elevamos la narrativa visual de tu historia con tomas espectaculares desde el cielo de la Patagonia.
           </p>
         </div>
-        <div className="mt-12 grid gap-7 md:grid-cols-2">
+        <div className="mt-12 grid gap-7 md:grid-cols-3 md:gap-4 lg:gap-7">
           <VideoCard video={byId['poli-jona-drone']} />
           <VideoCard video={byId.paisajes} />
+          <VideoCard video={byId.yagra} />
         </div>
         <section className="mt-14" aria-labelledby="ach-heading">
           <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
@@ -33,11 +34,8 @@ export default function DroneSection() {
             </div>
           </div>
         </section>
-        <div className="mt-14 grid items-start gap-6 md:grid-cols-[1.36fr_1fr]">
-          <div className="grid grid-cols-[2fr_1fr] items-start gap-4 sm:grid-cols-[3fr_1fr]">
-            <VideoCard video={byId.yagra} />
-            <VideoCard video={byId['clip-2']} caption="Nueva sucursal" />
-          </div>
+        <div className="mt-14 grid grid-cols-[1fr_2fr] items-start gap-4 sm:grid-cols-[1fr_3.16fr] lg:gap-7">
+          <VideoCard video={byId['clip-2']} />
           <VideoCard video={byId.palm} />
         </div>
       </div>
