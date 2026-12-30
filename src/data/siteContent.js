@@ -26,10 +26,31 @@ export const portfolioCategories = [
 
 export const weddings = [
   {
+    couple: 'William & Milagros',
+    location: 'Patagonia Argentina',
+    variant: 'art',
+    images: Array.from({ length: 7 }, (_, index) => `/bodas/william-milagros-${index + 1}.webp`),
+  },
+  {
     couple: 'Ailen & Otto',
     location: 'Patagonia Argentina',
     variant: 'art',
     images: [3, 1, 4, 2].map((number) => `/album-2112/ailen-otto-${number}.webp`),
+  },
+  {
+    couple: 'Andrea & Facu',
+    location: 'Patagonia Argentina',
+    variant: 'art',
+    images: [
+      '/bodas/andrea-facu-1.webp',
+      '/album-2112/fiesta-1.webp',
+      '/bodas/andrea-facu-3.webp',
+      '/album-2112/fiesta-2.webp',
+      '/bodas/andrea-facu-5.webp',
+      '/album-2112/fiesta-3.webp',
+      '/bodas/andrea-facu-7.webp',
+      '/bodas/andrea-facu-8.webp',
+    ],
   },
   {
     couple: 'Poli & Jona',
